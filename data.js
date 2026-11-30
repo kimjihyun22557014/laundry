@@ -1308,12 +1308,12 @@ window.ARCHIVE.people = [
         "day": 8,
         "image": "assets/choi-woojin/day-08.jpg",
         "date": "",
-        "brand": "Supreme",
-        "color": "Navy",
-        "material": "100% Cotton",
-        "note": "겉이 일어나 있는 느낌의 제품이다. 그렇기에 색다른 느낌을 준다.",
+        "brand": "Obey",
+        "color": "Black and White",
+        "material": "",
+        "note": "포근할 것 같은 비주얼에 그렇지 않은 착용감. 생각보다 거친 느낌을 주는 소재이다.",
         "tags": [],
-        "product": "Frayed Textured Plaid Shirt"
+        "product": "Magnolia Crew Sweater"
       },
       {
         "day": 9,
@@ -1419,7 +1419,7 @@ window.ARCHIVE.people = [
         "day": 19,
         "image": "assets/choi-woojin/day-19.jpg",
         "date": "",
-        "brand": "niqlo",
+        "brand": "Uniqlo",
         "color": "Black",
         "material": "61% Polyester, 39% Recycled Polyester",
         "note": "얇고 활동성이 좋은 후드집업이다. 자외선 차단도 되고 통기성이 좋아서 여름에 단품으로도 입는다. 편해서 손이 자주 가는 제품이나 너무 후리한 느낌이라 멀리 외출을 할 때는 잘 입지 못하는 것 같다.",
