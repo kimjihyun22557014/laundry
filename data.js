@@ -743,6 +743,176 @@ window.ARCHIVE.people = [
         "material": "",
         "note": "",
         "tags": []
+      },
+      {
+        "day": 14,
+        "image": "assets/jo-eunjo/day-14.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 15,
+        "image": "assets/jo-eunjo/day-15.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 16,
+        "image": "assets/jo-eunjo/day-16.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 17,
+        "image": "assets/jo-eunjo/day-17.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 18,
+        "image": "assets/jo-eunjo/day-18.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 19,
+        "image": "assets/jo-eunjo/day-19.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 20,
+        "image": "assets/jo-eunjo/day-20.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 21,
+        "image": "assets/jo-eunjo/day-21.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 22,
+        "image": "assets/jo-eunjo/day-22.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 23,
+        "image": "assets/jo-eunjo/day-23.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 24,
+        "image": "assets/jo-eunjo/day-24.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 25,
+        "image": "assets/jo-eunjo/day-25.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 26,
+        "image": "assets/jo-eunjo/day-26.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 27,
+        "image": "assets/jo-eunjo/day-27.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 28,
+        "image": "assets/jo-eunjo/day-28.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 29,
+        "image": "assets/jo-eunjo/day-29.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
+      },
+      {
+        "day": 30,
+        "image": "assets/jo-eunjo/day-30.jpg",
+        "date": "",
+        "brand": "",
+        "color": "",
+        "material": "",
+        "note": "",
+        "tags": []
       }
     ]
   },
