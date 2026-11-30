@@ -1165,10 +1165,10 @@ window.ARCHIVE.people = [
         "day": 25,
         "image": "assets/choi-sua/day-25.jpg",
         "date": "11/22",
-        "brand": "",
-        "color": "",
-        "material": "",
-        "note": "",
+        "brand": "불명",
+        "color": "연한 살구 핑크색",
+        "material": "부드럽고 톡톡한 소재",
+        "note": "봄부터 겨울까지 사계절을 관통하여 입을 수 있는 윗옷이다. 지하상가에서 막 입기 좋아보여 샀는데 생각보다 더 편안하게 입기 좋은 듯 하다!",
         "tags": []
       },
       {
