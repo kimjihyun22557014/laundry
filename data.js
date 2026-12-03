@@ -708,10 +708,10 @@ window.ARCHIVE.people = [
         "day": 10,
         "image": "assets/jo-eunjo/day-10.jpg",
         "date": "",
-        "brand": "Avirex",
-        "color": "Black",
-        "material": "Utility Shirt",
-        "note": "구미래 플리마켓에서 네고에 성공해 구매한 셔츠다. 셔츠이지만, 자켓같은 느낌을 준다. 등에는 실제 미국 해병대 로고가 큼지막하게 프린팅되어 있다. 처음에는 그래서 어쩌라고 싶었지만, 같이 간 친구가 너무 멋있다며 부추기는 바람에 나도 덩달아 멋있어 보이게 되었다.",
+        "brand": "Alpha Industries",
+        "color": "Khaki",
+        "material": "Shell & Lining: 100% Nylon / Interlining: 100% Synthetic Fiber",
+        "note": "모자를 쓰면 눈사람이 될 수 있는 옷. 모자에 달린 털이 생각보다 거칠거칠하고, 지퍼도 뻑뻑하다. 그치만 주머니가 많아서 가방 없이 외출이 가능하다.",
         "tags": []
       },
       {
@@ -778,10 +778,10 @@ window.ARCHIVE.people = [
         "day": 17,
         "image": "assets/jo-eunjo/day-17.jpg",
         "date": "",
-        "brand": "Zara",
-        "color": "Beige",
+        "brand": "MSCHF",
+        "color": "Washed Mint",
         "material": "100% Cotton",
-        "note": "화이트를 사고 싶었지만 품절이라 베이지로 구입한 옷. 넥라인과 소매 끝이 자연스럽게 말려 올라가는 것이 특징이다. 베이지 특유의 색감 탓에 잘못 입으면 꼬질꼬질해 보인다. 언젠가 유현선 교수님도 같은 옷을 입고 오신 적이 있다.",
+        "note": "수능이 끝난 후 엄마에게 받은 상품권으로 구입한 후드 집업. 원단과 마감이 모두 튼튼해 오랫동안 즐겨 입었다. 소매 끝에 핑거홀이 있어 손까지 따뜻하게 감싸준다. 곳곳에 숨어 있는 디테일 덕분에 오래 입어도 좀처럼 질리지 않는다.",
         "tags": []
       },
       {
@@ -858,10 +858,10 @@ window.ARCHIVE.people = [
         "day": 25,
         "image": "assets/jo-eunjo/day-25.jpg",
         "date": "",
-        "brand": "Wellbeing Express",
-        "color": "Blue Green",
-        "material": "74% Acryl, 26% Polyester",
-        "note": "친한 언니에게서 산 니트 후드집업이다. 팔 부분에 구멍이 뚫려 있어 생각보다 춥기도, 따뜻하기도 하다. 다만, 후드가 생각보다 작아서 뒤집어쓰면 대두처럼 보인다.",
+        "brand": "Kaywon University of Art&Design (Tijuri)",
+        "color": "Black",
+        "material": "Polyester 50%, Polyurethane 50%",
+        "note": "티주리에서 주문제작한 2026 계원예대 학잠이다. 이번 년도 총학생회로 활동하며 얻은 유일한 것. 생각보다 따뜻하지만, 아직 많이 입지 않아서 팔 부분 움직임이 어색하게 느껴진다.",
         "tags": []
       },
       {
@@ -889,19 +889,19 @@ window.ARCHIVE.people = [
         "image": "assets/jo-eunjo/day-28.jpg",
         "date": "",
         "brand": "Unknown",
-        "color": "White",
-        "material": "100% Cotton (Estimated)",
-        "note": "빈티지로 구입한 멀티 포켓 자켓. 넥라인이 태슬처럼 해져 있고, 버클로 여밀 수 있는 것이 특징이다. 울 세제로 조심스럽게 손세탁했건만, 없던 구멍이 생겼다. 아무래도 너무 오래되어 서서히 녹아내리는 것 같다. 다 녹아 없어지기 전에 부지런히 입어야지...",
+        "color": "French Blue",
+        "material": "100% Moleskin",
+        "note": "구미래 플리마켓에서 구입한 프렌치 워크 자켓. 곳곳이 심하게 해져 있고, 글루건 본드 자국까지 남아 있을 정도로 꼬질하다. 그치만 그 부분이 매력적이다. 오히려 이렇게 세월의 흔적이 고스란히 남아 있지 않았다면, 지금만큼 매력적이지 않았을 것 같다.",
         "tags": []
       },
       {
         "day": 29,
         "image": "assets/jo-eunjo/day-29.jpg",
         "date": "",
-        "brand": "Unknown",
-        "color": "White",
-        "material": "100% Cotton (Estimated)",
-        "note": "빈티지로 구입한 멀티 포켓 자켓. 넥라인이 태슬처럼 해져 있고, 버클로 여밀 수 있는 것이 특징이다. 울 세제로 조심스럽게 손세탁했건만, 없던 구멍이 생겼다. 아무래도 너무 오래되어 서서히 녹아내리는 것 같다. 다 녹아 없어지기 전에 부지런히 입어야지...",
+        "brand": "Alpha Industries",
+        "color": "Khaki",
+        "material": "Shell & Lining: 100% Nylon / Interlining: 100% Synthetic Fiber",
+        "note": "온라인 빈티지 숍에서 구입한 일명 개파카. 처음에는 기대했던 것만큼 따뜻하지 않다고 생각했지만, 입다 보니 따뜻한 것 같기도 하다. 허벅지 중간까지 내려오는 넉넉한 기장 때문에 통이 넓은 바지와 입어야 한다.",
         "tags": []
       },
       {
