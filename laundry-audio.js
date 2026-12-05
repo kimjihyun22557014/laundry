@@ -2,7 +2,7 @@
 'use strict';
 const button=document.querySelector('#sound-toggle');
 const volume=document.querySelector('#sound-volume');
-let context=null,master=null,enabled=false;
+let context=null,master=null,enabled=true;
 function updateLevel(){
  if(!master)return;
  const audible=enabled&&!document.body.classList.contains('is-paused')&&!document.hidden;
@@ -47,23 +47,44 @@ function createSound(){
  wash.connect(washDepth);washDepth.connect(water.gain);
  noise.start();wash.start();
 }
-button.addEventListener('click',async()=>{
+function syncControls(){
+ const playing=enabled&&context&&context.state==='running';
+ button.setAttribute('aria-pressed',String(Boolean(playing)));
+ button.setAttribute('aria-label',playing?'세탁기 소리 끄기':'세탁기 소리 재생하기');
+ volume.hidden=!enabled;
+}
+function startSound(){
+ if(!enabled)return;
  try{
-  if(!context)createSound();
-  if(context.state!=='running')await context.resume();
-  enabled=!enabled;button.setAttribute('aria-pressed',String(enabled));
-  button.setAttribute('aria-label',enabled?'세탁기 소리 끄기':'세탁기 소리 켜기');
-  volume.hidden=!enabled;
+  if(!context){
+   createSound();
+   context.addEventListener('statechange',()=>{syncControls();updateLevel()});
+  }
   updateLevel();
+  if(context.state!=='running')context.resume().then(()=>{syncControls();updateLevel()}).catch(()=>{syncControls()});
+  syncControls();
  }catch(error){
-  enabled=false;button.setAttribute('aria-pressed','false');
-  button.setAttribute('aria-label','이 브라우저에서는 소리를 재생할 수 없습니다');
-  button.disabled=false;
+  enabled=false;volume.hidden=true;
+  button.setAttribute('aria-pressed','false');
+  button.setAttribute('aria-label','세탁기 소리 다시 재생하기');
  }
+}
+button.addEventListener('click',()=>{
+ const playing=enabled&&context&&context.state==='running';
+ enabled=!playing;
+ if(enabled)startSound();
+ else{updateLevel();syncControls()}
 });
+function unlockSound(event){
+ if(event.target.closest&&event.target.closest('#sound-toggle, #sound-volume'))return;
+ if(enabled&&(!context||context.state!=='running'))startSound();
+}
+document.addEventListener('pointerdown',unlockSound,{capture:true,passive:true});
+document.addEventListener('keydown',unlockSound,{capture:true});
 volume.addEventListener('input',updateLevel);
 document.addEventListener('laundrymotionchange',updateLevel);
-document.addEventListener('visibilitychange',updateLevel);
+document.addEventListener('visibilitychange',()=>{updateLevel();if(!document.hidden&&enabled)startSound()});
 window.addEventListener('pagehide',()=>{if(master)master.gain.value=0;if(context)context.suspend()});
-window.addEventListener('pageshow',()=>{if(enabled&&context)context.resume().then(updateLevel).catch(()=>{})});
+window.addEventListener('pageshow',()=>{if(enabled)startSound()});
+startSound();
 })();
