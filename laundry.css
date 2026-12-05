@@ -12,3 +12,8 @@
 #sound-toggle:disabled{opacity:.3;cursor:default}
 @media(max-width:1000px){#sound-toggle{bottom:10px}}
 @media(max-height:500px) and (min-width:1001px){#sound-toggle{bottom:4px}}
+
+.load-link{position:absolute;left:50%;top:48%;width:calc(var(--reach)*2.9);height:calc(var(--reach)*2.9);transform:translate(-50%,-50%);z-index:10;cursor:pointer}
+.load-link .vortex-space{left:50%;top:50%}
+.load-link:focus-visible{outline:1px solid #777;outline-offset:8px;border-radius:10px}
+@media(max-width:1000px){.load-link{top:46%}}

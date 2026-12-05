@@ -33,7 +33,7 @@ people.forEach((person,index)=>{
   }
   turn++;
  });
- const name=document.createElement('a');name.className='person-label';name.href='index.html?person='+person.id;name.textContent=person.name;name.setAttribute('aria-label',person.name+'의 옷 기록 보기');station.append(space,name);room.append(station);
+ const name=document.createElement('a');name.className='person-label';name.href='index.html?person='+person.id;name.textContent=person.name;name.setAttribute('aria-label',person.name+'의 옷 기록 보기');const bundle=document.createElement('a');bundle.className='load-link';bundle.href=name.href;bundle.setAttribute('aria-label',person.name+'의 세탁물 묶음, 개인 기록 보기');bundle.append(space);station.append(bundle,name);room.append(station);
 });
 const toggle=document.querySelector('#motion-toggle');
 function sync(){document.body.classList.toggle('is-paused',paused);toggle.setAttribute('aria-pressed',String(paused));toggle.setAttribute('aria-label',paused?'회전 재생하기':'회전 멈추기');if(!paused){pendingChanges.forEach(apply=>apply());pendingChanges.clear()}document.dispatchEvent(new Event('laundrymotionchange'))}
