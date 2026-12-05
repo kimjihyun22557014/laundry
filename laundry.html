@@ -2,12 +2,13 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
 <title>세탁소</title>
-<link rel="stylesheet" href="laundry.css?v=loadlink-20261205-1">
+<link rel="stylesheet" href="laundry.css?v=volume-20261205-1">
 <script src="data.js?v=jo5-20261203-1" defer></script>
 <script src="laundry.js?v=loadlink-20261205-1" defer></script>
-<script src="laundry-audio.js?v=quiet-20261205-2" defer></script>
+<script src="laundry-audio.js?v=volume-20261205-1" defer></script>
 </head><body>
 <main class="laundry-room" aria-label="다섯 사람의 옷 소용돌이"></main>
 <button type="button" id="motion-toggle" aria-label="회전 멈추기" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 20 12 7 19.5Z"/></svg></button>
 <button type="button" id="sound-toggle" aria-label="세탁기 소리 켜기" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="speaker" d="M4 9v6h4l5 4V5L8 9Z"/><path class="sound-on" d="M16 8c2 2 2 6 0 8M19 5c4 4 4 10 0 14"/><path class="sound-off" d="m17 10 4 4m0-4-4 4"/></svg></button>
+<input id="sound-volume" type="range" min="0" max="100" step="1" value="35" aria-label="세탁기 소리 음량" hidden>
 </body></html>

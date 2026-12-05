@@ -17,3 +17,8 @@
 .load-link .vortex-space{left:50%;top:50%}
 .load-link:focus-visible{outline:1px solid #777;outline-offset:8px;border-radius:10px}
 @media(max-width:1000px){.load-link{top:46%}}
+
+#sound-volume{position:fixed;bottom:39px;left:calc(50% + 52px);width:72px;height:14px;z-index:100;accent-color:#aaa;cursor:pointer;opacity:.8}
+#sound-volume[hidden]{display:none}
+@media(max-width:1000px){#sound-volume{bottom:25px}}
+@media(max-height:500px) and (min-width:1001px){#sound-volume{bottom:19px}}

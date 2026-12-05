@@ -1,11 +1,13 @@
 (()=>{
 'use strict';
 const button=document.querySelector('#sound-toggle');
+const volume=document.querySelector('#sound-volume');
 let context=null,master=null,enabled=false;
 function updateLevel(){
  if(!master)return;
  const audible=enabled&&!document.body.classList.contains('is-paused')&&!document.hidden;
- master.gain.setTargetAtTime(audible?.009:0,context.currentTime,.65);
+ const level=.16*Math.pow(Number(volume.value)/100,1.2);
+ master.gain.setTargetAtTime(audible?level:0,context.currentTime,.3);
 }
 function createSound(){
  const AudioContext=window.AudioContext||window.webkitAudioContext;
@@ -13,11 +15,11 @@ function createSound(){
  context=new AudioContext();
  master=context.createGain();master.gain.value=0;master.connect(context.destination);
  // A soft, low motor hum with slow changes in its load.
- const motor=context.createGain();motor.gain.value=.09;motor.connect(master);
- [57,114,171].forEach((frequency,index)=>{
+ const motor=context.createGain();motor.gain.value=.12;motor.connect(master);
+ [85,170,340].forEach((frequency,index)=>{
   const oscillator=context.createOscillator(),gain=context.createGain();
   oscillator.type='sine';oscillator.frequency.value=frequency;
-  gain.gain.value=[.38,.12,.025][index];
+  gain.gain.value=[.24,.4,.08][index];
   oscillator.connect(gain);gain.connect(motor);oscillator.start();
  });
  const load=context.createOscillator(),loadDepth=context.createGain();
@@ -48,16 +50,18 @@ function createSound(){
 button.addEventListener('click',async()=>{
  try{
   if(!context)createSound();
-  if(context.state==='suspended')await context.resume();
+  if(context.state!=='running')await context.resume();
   enabled=!enabled;button.setAttribute('aria-pressed',String(enabled));
   button.setAttribute('aria-label',enabled?'세탁기 소리 끄기':'세탁기 소리 켜기');
+  volume.hidden=!enabled;
   updateLevel();
  }catch(error){
   enabled=false;button.setAttribute('aria-pressed','false');
   button.setAttribute('aria-label','이 브라우저에서는 소리를 재생할 수 없습니다');
-  button.disabled=true;
+  button.disabled=false;
  }
 });
+volume.addEventListener('input',updateLevel);
 document.addEventListener('laundrymotionchange',updateLevel);
 document.addEventListener('visibilitychange',updateLevel);
 window.addEventListener('pagehide',()=>{if(master)master.gain.value=0;if(context)context.suspend()});
