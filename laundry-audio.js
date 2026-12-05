@@ -6,7 +6,7 @@ let context=null,master=null,enabled=false;
 function updateLevel(){
  if(!master)return;
  const audible=enabled&&!document.body.classList.contains('is-paused')&&!document.hidden;
- const level=.16*Math.pow(Number(volume.value)/100,1.2);
+ const level=.32*Math.pow(Number(volume.value)/100,1.2);
  master.gain.setTargetAtTime(audible?level:0,context.currentTime,.3);
 }
 function createSound(){
